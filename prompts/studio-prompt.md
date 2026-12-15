@@ -17,6 +17,12 @@ If a scene needs a photo or a photo frame, try to use a screenshot and put it in
 If one camera shot zooms in and another zoom-in follows, use at least a different position, and not too fast.
 (two push-ins in a row on the same subject must come from different angles, at least about 30 degrees apart, or turn one into a pull-out / OTS)
 
+CameraRef Studio style (mandatory):
+- Pacing: snappy cuts every 1.0-2.2 s (avg ~1.45 s/shot); zero-gap shot boundaries (`shot[i].endFrame == shot[i+1].startFrame`) so 60fps playback never blinks back to Shot 1.
+- Front-face 3/4 framing: cheat dialogue facing slightly toward camera (`rotationY ≈ ±1.22`); place face close-ups 1°-30° off `Head.LookVector` at `5.3-6.8` studs (`fov 48-50`), medium/2-shots at `8.5-13.0` studs (`fov 52-56`), never side-profile or cramped.
+- Untouched MC hair (`Pal Hair` welded to `Head` with exact original `C0/C1`).
+- Caught/dragged motion: keep fleeing `rotationY` when caught from behind; use non-`idle` base (`anim="sleep"`) + dragged `pose` when sliding/dragging > 2 studs/s so `Actors.lua` never auto-walks.
+
 Also use the Face folder: pick faces as needed (you can see them), use Mouth for the girl, and the Additions too (e.g. blushing).
 
 This Short comes from a FINISHED SCRIPT ("Ready script" mode, SKILL.md 0d), ROMCOM style, recorded Indonesian VO (no subtitles).

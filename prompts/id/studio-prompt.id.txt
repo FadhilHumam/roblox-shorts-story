@@ -8,6 +8,12 @@ jika scne membutuhkan foto, atau tempat foto, usahakan memakai screenshot lalu d
 lalu misal ada shot kamera yang zoom in, dan ada lagi tuh zoom in, minimal dari posisi yang berbeda dan ngga kecepetan
 (dua push-in berturut-turut ke subjek yang sama wajib dari sudut berbeda, minimal sekitar 30 derajat, atau salah satunya diganti pull-out / OTS)
 
+Gaya CameraRef Studio (wajib):
+- Pacing cepat 1,0–2,2 detik/shot (rata-rata ~1,45 detik); batas antar shot wajib tanpa celah (`shot[i].endFrame == shot[i+1].startFrame`) supaya playback 60fps tidak blink balik ke Shot 1.
+- Framing wajah 3/4 depan: miringkan hadap dialog sedikit ke kamera (`rotationY ≈ ±1.22`), close-up wajah berada 1°–30° dari depan hidung (`Head.LookVector`) di jarak `5,3–6,8` stud (`fov 48–50`), medium/2-shot `8,5–13,0` stud (`fov 52–56`), jangan menyorot samping/telinga atau terlalu dekat.
+- Jangan ubah posisi/weld rambut MC (`Pal Hair` wajib tetap ter-weld ke `Head` dengan `C0/C1` asli).
+- Gerakan ketangkep/terseret: pertahankan `rotationY` arah lari saat tertangkap dari belakang; pakai base non-`idle` (`anim="sleep"`) + `pose` terseret saat ditarik > 2 stud/detik agar plugin tidak otomatis mengubahnya jadi berjalan.
+
 lalu pakai juga di folder face, pakai face itu sesuai kebutuhan, lihat kan bisa kamu, juga pakai mouth buat cweknya, dan additions nya sekalian, misal blushing kan ada tuh
 
 Ini Short dari NASKAH JADI (mode "Ready script", SKILL.md 0d), gaya ROMCOM, VO Indo rekaman (tanpa subtitle).
